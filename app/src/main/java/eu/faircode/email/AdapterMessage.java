@@ -1689,6 +1689,22 @@ public class AdapterMessage extends RecyclerView.Adapter<AdapterMessage.ViewHold
                     ivThread.clearColorFilter();
             }
 
+            // ModernMail: en modo compacto no se muestra la etiqueta de la cuenta, pero los iconos
+            // de su línea (conversación, borrador, respondido...) van centrados en ella. Si hay
+            // alguno, la línea se conserva (etiqueta invisible) para que no se monten sobre la
+            // vista previa; si no hay ninguno, la línea desaparece y la fila queda compacta
+            if (compact && viewType != ViewType.THREAD) {
+                boolean icons = (ivType.getVisibility() == View.VISIBLE ||
+                        ivFound.getVisibility() == View.VISIBLE ||
+                        ibSnoozed.getVisibility() == View.VISIBLE ||
+                        ivClassified.getVisibility() == View.VISIBLE ||
+                        ivAnswered.getVisibility() == View.VISIBLE ||
+                        ivForwarded.getVisibility() == View.VISIBLE ||
+                        tvCount.getVisibility() == View.VISIBLE ||
+                        ivThread.getVisibility() == View.VISIBLE);
+                tvFolder.setVisibility(icons ? View.INVISIBLE : View.GONE);
+            }
+
             // Starred
             bindFlagged(message, expanded);
 
