@@ -95,14 +95,14 @@ jobs:
         if: steps.version.outputs.omitir != 'true'
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon --stacktrace -PmmVersionName=${{ steps.version.outputs.version }} assembleGithubRelease
+          ./gradlew --no-daemon --stacktrace -PmmVersionName=${{ steps.version.outputs.version }} assembleFdroidRelease
 
       - name: Subir el APK
         if: steps.version.outputs.omitir != 'true'
         uses: actions/upload-artifact@v6
         with:
           name: ModernMail-APK
-          path: app/build/outputs/apk/github/release/*.apk
+          path: app/build/outputs/apk/fdroid/release/*.apk
           if-no-files-found: error
 
       # Publica el APK en Releases para poder actualizar desde el móvil (p. ej. con Obtainium).
@@ -113,7 +113,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           VERSION="${{ steps.version.outputs.version }}"
-          cp app/build/outputs/apk/github/release/*.apk "ModernMail-${VERSION}.apk"
+          cp app/build/outputs/apk/fdroid/release/*.apk "ModernMail-${VERSION}.apk"
           gh release create "v${VERSION}" "ModernMail-${VERSION}.apk" \
             --repo "${{ github.repository }}" \
             --target "${{ github.sha }}" \

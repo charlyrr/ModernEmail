@@ -269,6 +269,8 @@ android {
         }
         fdroid {
             dimension "all"
+            // ModernMail: compilación sin Google (es la que se publica), con identificador propio
+            applicationIdSuffix ".modern"
             manifestPlaceholders.largeHeap = false
             manifestPlaceholders.build_uuid = UUID.nameUUIDFromBytes(("fdroid" + getVersionCode() + getRevision()).getBytes()).toString();
             externalNativeBuild {

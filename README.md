@@ -55,6 +55,8 @@ clean, calm and consistent.
   counts down the time left to undo.
 - **Polished details**: smooth transitions, rounded menus and dialogs, cleaner notifications, and
   content drawn behind a transparent navigation bar.
+- **Google-free**: built from FairEmail's F-Droid variant, without Google Play Services or any other
+  proprietary Google component. Google and Gmail accounts can still be added if you want.
 
 ### Install and update
 
@@ -82,7 +84,7 @@ previous one.
 ### Build
 
 ```
-./gradlew assembleGithubRelease
+./gradlew assembleFdroidRelease
 ```
 
 You need a `keystore.properties` file with your own signing key, as in FairEmail.
@@ -123,6 +125,9 @@ conexión. La interfaz está rediseñada para ser limpia, tranquila y coherente.
   línea fina que marca el tiempo que queda para deshacer.
 - **Detalles cuidados**: transiciones suaves, menús y diálogos redondeados, notificaciones más
   limpias y contenido que se dibuja por detrás de una barra de navegación transparente.
+- **Sin Google**: se compila a partir de la variante para F-Droid de FairEmail, sin Google Play
+  Services ni ningún otro componente propietario de Google. Las cuentas de Google o Gmail se pueden
+  seguir añadiendo si quieres.
 
 ### Instalar y actualizar
 
@@ -151,7 +156,7 @@ actualización se instala encima de la anterior.
 ### Compilar
 
 ```
-./gradlew assembleGithubRelease
+./gradlew assembleFdroidRelease
 ```
 
 Hace falta un archivo `keystore.properties` con una clave de firma propia, como en FairEmail.
