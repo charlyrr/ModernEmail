@@ -3,12 +3,14 @@ plugins {
     id 'de.undercouch.download'
 }
 
-def getVersionCode = { -> return 2341 }
-// Versión de ModernMail (la de FairEmail en la que se basa es 1.<getVersionCode>)
-def modernMailVersion = "1.3"
+def getVersionCode = { -> return 2342 }
 def getRevision = { -> return "a" }
 def getReleaseName = { -> return "Elopteryx" }
 // https://en.wikipedia.org/wiki/List_of_dinosaur_genera
+
+// Versión de ModernMail (la de FairEmail en la que se basa es 1.<getVersionCode>).
+// Va separada de las líneas de versión de FairEmail para no chocar cuando publican una nueva
+def modernMailVersion = "1.3"
 
 def keystoreProperties = new Properties()
 if (rootProject.file("keystore.properties").exists())
