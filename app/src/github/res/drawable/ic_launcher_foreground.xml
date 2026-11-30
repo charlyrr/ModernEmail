@@ -1,19 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- ModernMail: sobre de trazo blanco, centrado en la zona segura del icono adaptable -->
+<!-- ModernMail (icono "Cristal"): sobre de cristal translúcido con un brillo celeste detrás,
+     dentro de la zona segura del icono adaptable -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Cuerpo del sobre -->
+    <!-- Brillo celeste que asoma por detrás del cristal -->
+    <path android:pathData="M57,41a14,14 0,1 0,28 0a14,14 0,1 0,-28 0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="71"
+                android:centerY="41"
+                android:endColor="#5BC8FF"
+                android:gradientRadius="14"
+                android:startColor="#8FF5FF"
+                android:type="radial" />
+        </aapt:attr>
+    </path>
+    <!-- Cristal: relleno blanco translúcido, más luminoso arriba -->
+    <path android:pathData="M37,40h34a8,8 0,0 1,8 8v19a8,8 0,0 1,-8 8h-34a8,8 0,0 1,-8 -8v-19a8,8 0,0 1,8 -8z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endColor="#2EFFFFFF"
+                android:endX="54"
+                android:endY="75"
+                android:startColor="#8CFFFFFF"
+                android:startX="54"
+                android:startY="40"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+    <!-- Canto del cristal -->
     <path
-        android:pathData="M36,39h36a5,5 0,0 1,5 5v20a5,5 0,0 1,-5 5h-36a5,5 0,0 1,-5 -5v-20a5,5 0,0 1,5 -5z"
-        android:strokeWidth="4.5"
-        android:strokeColor="#FFFFFF"
-        android:strokeLineJoin="round" />
+        android:pathData="M37,40h34a8,8 0,0 1,8 8v19a8,8 0,0 1,-8 8h-34a8,8 0,0 1,-8 -8v-19a8,8 0,0 1,8 -8z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#D9FFFFFF" />
     <!-- Solapa -->
     <path
-        android:pathData="M33,43l21,14l21,-14"
+        android:pathData="M34,46L54,60L74,46"
         android:strokeWidth="4.5"
         android:strokeColor="#FFFFFF"
         android:strokeLineCap="round"
