@@ -10,6 +10,7 @@ on:
       - '**.md'
       - '.gitattributes'
       - '.github/**'
+      - 'fastlane/**'
   workflow_dispatch:
 
 # "write" es necesario para publicar el APK en Releases
@@ -77,7 +78,7 @@ jobs:
           ULTIMA="$(gh api "repos/${{ github.repository }}/releases/latest" --jq .target_commitish 2>/dev/null || true)"
           if [ "${{ github.event_name }}" = "push" ] && [ -n "$ULTIMA" ] \
               && git fetch -q --depth=1 origin "$ULTIMA" 2>/dev/null \
-              && git diff --quiet "$ULTIMA" HEAD -- . ':(exclude)*.md' ':(exclude).github' ':(exclude).gitattributes'; then
+              && git diff --quiet "$ULTIMA" HEAD -- . ':(exclude)*.md' ':(exclude).github' ':(exclude).gitattributes' ':(exclude)fastlane'; then
             echo "omitir=true" >> "$GITHUB_OUTPUT"
             echo "::notice::Sin cambios de código desde la última versión publicada: no se compila."
             exit 0
@@ -90,6 +91,22 @@ jobs:
           fi
           echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
           echo "::notice::Versión ${VERSION}"
+
+      # La versión queda escrita en el código (app/modernmail.properties) en un commit propio,
+      # y la etiqueta de la versión se pone sobre ese commit: F-Droid compila cada versión a
+      # partir de su etiqueta y así obtiene exactamente el mismo nombre de versión
+      - name: Fijar la versión en el código
+        id: fijar
+        if: steps.firma.outputs.permanente == 'true' && steps.version.outputs.omitir != 'true'
+        run: |
+          VERSION="${{ steps.version.outputs.version }}"
+          printf '# Versión de ModernMail. La escribe el flujo de publicación en cada versión.\nversionName=%s\n' "$VERSION" > app/modernmail.properties
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/modernmail.properties
+          git commit -q -m "ModernMail ${VERSION}"
+          git push -q origin HEAD:master
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Compilar
         if: steps.version.outputs.omitir != 'true'
@@ -116,6 +133,6 @@ jobs:
           cp app/build/outputs/apk/fdroid/release/*.apk "ModernMail-${VERSION}.apk"
           gh release create "v${VERSION}" "ModernMail-${VERSION}.apk" \
             --repo "${{ github.repository }}" \
-            --target "${{ github.sha }}" \
+            --target "${{ steps.fijar.outputs.sha }}" \
             --title "ModernMail ${VERSION}" \
             --notes "ModernMail ${VERSION}. Qué es y qué cambia respecto a FairEmail: https://github.com/${{ github.repository }}#readme"

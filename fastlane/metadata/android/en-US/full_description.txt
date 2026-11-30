@@ -1,0 +1,23 @@
+ModernMail is <a href="https://github.com/M66B/FairEmail">FairEmail</a>, the open source and privacy-friendly email app by Marcel Bokhorst, with a new face: clean, calm and consistent.
+
+<b>Design</b>
+<ul>
+<li>"Aire" design in light, dark and black: a very light grey background, rounded white blocks and a single accent color</li>
+<li>Four themes: Aire, Violet, Professional and Glass, with frosted-glass floating buttons (real blur on Android 12 and later)</li>
+<li>A calm inbox: large title with the unread count, light filter chips, messages grouped by day and rows of equal height with an unread dot and a pastel account label</li>
+<li>Comfortable reading: prominent subject, sender block, attachments as cards, a floating action bar and a round reply button</li>
+<li>Floating notices: "Undo" appears in a floating card with a line that counts down the time left</li>
+</ul>
+
+<b>Everything FairEmail does</b>
+<ul>
+<li>Multiple accounts and a unified inbox</li>
+<li>Privacy protection, such as blocking tracking images</li>
+<li>OpenPGP and S/MIME encryption</li>
+<li>Rules, folders, search and offline use</li>
+</ul>
+
+<b>Without Google</b>
+ModernMail is built from FairEmail's F-Droid variant, without Google Play Services or any other proprietary Google component. Google and Gmail accounts can still be added if you want.
+
+ModernMail is an unofficial, modified version of FairEmail. It is not endorsed or supported by FairEmail's author: please do not contact him about problems with this version.

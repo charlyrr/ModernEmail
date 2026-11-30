@@ -1,0 +1,5 @@
+• Compilación sin Google (sin Google Play Services)
+• Nuevo icono "Cristal"
+• Bandeja más limpia: chips de filtro y un único botón de redactar
+• Avisos flotantes con cuenta atrás para deshacer
+• Últimas novedades de FairEmail (1.2342)

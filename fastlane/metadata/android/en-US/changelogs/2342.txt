@@ -1,0 +1,5 @@
+• Google-free build (no Google Play Services)
+• New "Glass" app icon
+• Cleaner inbox: filter chips and a single compose button
+• Floating notices with an undo countdown
+• Latest FairEmail changes (1.2342)
