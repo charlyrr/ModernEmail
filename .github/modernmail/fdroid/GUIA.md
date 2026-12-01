@@ -10,7 +10,8 @@ ModernMail ya cumple lo que piden las dos tiendas:
 - La ficha de la tienda (textos en inglés y español, icono, imagen de cabecera y capturas) está en
   `fastlane/metadata/android/`, que es donde la buscan las dos tiendas.
 
-Para las dos hace falta una cuenta de **GitLab** (gratuita): https://gitlab.com/users/sign_up
+Para IzzyOnDroid hace falta una cuenta de **Codeberg** y para F-Droid una de **GitLab** (las dos
+gratuitas).
 
 Datos que te pueden pedir:
 
@@ -30,17 +31,20 @@ Datos que te pueden pedir:
 IzzyOnDroid distribuye **nuestros propios APK de GitHub, con nuestra firma**: quien la instale desde
 ahí puede seguir actualizando también desde GitHub u Obtainium, y viceversa.
 
-1. Entra en https://gitlab.com/IzzyOnDroid/repo/-/issues/new
-2. Si te ofrece una plantilla de solicitud de inclusión (*inclusion request* o *app request*),
-   elígela y rellena los campos con los datos de la tabla. Si no, pon como título
-   `Inclusion request: ModernMail` y pega este texto:
+IzzyOnDroid **ya no recibe solicitudes en GitLab**: ahora están en **Codeberg**, así que para esta
+tienda hace falta una cuenta de Codeberg (gratuita): https://codeberg.org/user/sign_up
+
+1. Entra en https://codeberg.org/IzzyOnDroid/repodata/issues/new
+2. Si te ofrece varias plantillas, elige la de **solicitud de inclusión de una app** (*inclusion
+   request* o *app request*) y rellena sus campos con los datos de la tabla de arriba. Si no hay
+   plantilla, pon como título `Inclusion request: ModernMail` y pega este texto:
 
 ```
 App: ModernMail
 Package name: eu.faircode.email.modern
 Source code: https://github.com/charlyrr/ModernEmail
 License: GPL-3.0-only
-APKs: https://github.com/charlyrr/ModernEmail/releases (one APK per release, attached to each GitHub release)
+APKs: https://github.com/charlyrr/ModernEmail/releases (one APK attached to each GitHub release)
 Signing certificate SHA-256: 3ee6f17a355a14a95251641d084158907312e43587950db387fc3083b6766898
 
 ModernMail is a modified version of FairEmail (GPLv3) with a redesigned, cleaner interface:
@@ -51,12 +55,16 @@ It is built from FairEmail's F-Droid flavor, so the APK contains no Google Play 
 Firebase or any other proprietary component. It uses its own package name and can be installed
 next to FairEmail.
 
+Note on versionCode: ModernMail keeps FairEmail's versionCode, because FairEmail's settings
+migrations depend on it. ModernMail releases made between two FairEmail versions share the same
+versionCode; the versionName (1.3.N) changes with every release.
+
 Fastlane metadata (English and Spanish, icon, feature graphic and screenshots) is available in
 fastlane/metadata/android. The APK is about 30 MB.
 ```
 
-3. Envía la solicitud y estate atento a las respuestas: Izzy suele revisar en pocos días y a
-   veces hace alguna pregunta o pide un pequeño cambio. Si es así, dímelo y lo preparo.
+3. Envía la solicitud y estate atento a las respuestas: suelen revisar en pocos días y a veces
+   hacen alguna pregunta o piden un pequeño cambio. Si es así, cópiame el mensaje y lo preparo.
 
 ---
 
