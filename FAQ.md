@@ -84,6 +84,7 @@ For authorizing:
 * Yandex: please check if [IMAP is enabled](https://yandex.com/support/mail/mail-clients/others.html)
 * Comcast/Xfinity: please check if [third party email access](https://www.xfinity.com/support/articles/third-party-email-access) is enabled
 * Mailbox.org: with two factor authentication you'll need to use [an app password](https://kb.mailbox.org/en/private/security-and-privacy/application-passwords-for-external-programs/) ([German](https://kb.mailbox.org/de/privat/sicherheit-und-privatsphaere/applikationspasswoerter-fuer-externe-programme/))
+* Tim.it/Tin.it/Alice.it: *Imap4 access not allowed* means you can access the account only via a TIM landline or mobile network, please [see here](https://www.tim.it/assistenza/assistenza-tecnica/mail/configurazione/client-mobile)
 
 **Important:**
 
@@ -635,7 +636,8 @@ Sometimes the right host name is in the error message.
 
 You should try to fix this by contacting your provider or by getting a valid security certificate
 because invalid security certificates are insecure and allow [man-in-the-middle attacks](https://en.wikipedia.org/wiki/Man-in-the-middle_attack).
-If money is an obstacle, you can get free security certificates from [Let’s Encrypt](https://letsencrypt.org).
+
+You could disable the option '*Check host name against server certificates*' on the connection settings tab page to temporarily workaround the issue.
 
 The quick, but unsafe solution (not advised), is to enable *Insecure connections* in the advanced identity settings
 (navigation menu, tap *Settings*, tap *Manual setup*, tap *Identities*, tap the identity, tap *Advanced*).

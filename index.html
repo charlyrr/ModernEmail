@@ -108,6 +108,7 @@
 <li>Yandex: please check if <a href="https://yandex.com/support/mail/mail-clients/others.html">IMAP is enabled</a></li>
 <li>Comcast/Xfinity: please check if <a href="https://www.xfinity.com/support/articles/third-party-email-access">third party email access</a> is enabled</li>
 <li>Mailbox.org: with two factor authentication you’ll need to use <a href="https://kb.mailbox.org/en/private/security-and-privacy/application-passwords-for-external-programs/">an app password</a> (<a href="https://kb.mailbox.org/de/privat/sicherheit-und-privatsphaere/applikationspasswoerter-fuer-externe-programme/">German</a>)</li>
+<li>Tim.it/Tin.it/Alice.it: <em>Imap4 access not allowed</em> means you can access the account only via a TIM landline or mobile network, please <a href="https://www.tim.it/assistenza/assistenza-tecnica/mail/configurazione/client-mobile">see here</a></li>
 </ul>
 <p><strong>Important:</strong></p>
 <p><em>There is a good reason why the app warns against using a VPN:</em> With a VPN, you share a single network address with many people, and not all of those people will behave properly all the time. Most email servers automatically block network addresses when abuse is detected, for example, when someone tries to send spam. That is why a VPN is often problematic for email. Someone else’s misconduct can affect you. So if there are authentication problems while using a VPN, either when configuring or using an account, try turning off the VPN, or create an exception for FairEmail in the VPN app.</p>
@@ -566,7 +567,8 @@ or by installing the GitHub version of the app (as an update) and enabling insec
 <p><strong>Goneo</strong>: please <a href="https://www.goneo.de/hilfe/email/zertifikatswarnung">see here</a>.</p>
 <p>This can be caused by using an incorrect host name, so first double-check the host name in the advanced identity/account settings (tap <em>Manual setup and account options</em>). Please see the documentation of the email provider about the right host name. Sometimes the right host name is in the error message.</p>
 <p><del>Another possible cause is <a href="https://github.com/appmattus/certificatetransparency">Certificate transparency</a> failing, so try disabling it in the connection settings tab page.</del></p>
-<p>You should try to fix this by contacting your provider or by getting a valid security certificate because invalid security certificates are insecure and allow <a href="https://en.wikipedia.org/wiki/Man-in-the-middle_attack">man-in-the-middle attacks</a>. If money is an obstacle, you can get free security certificates from <a href="https://letsencrypt.org">Let’s Encrypt</a>.</p>
+<p>You should try to fix this by contacting your provider or by getting a valid security certificate because invalid security certificates are insecure and allow <a href="https://en.wikipedia.org/wiki/Man-in-the-middle_attack">man-in-the-middle attacks</a>.</p>
+<p>You could disable the option ‘<em>Check host name against server certificates</em>’ on the connection settings tab page to temporarily workaround the issue.</p>
 <p>The quick, but unsafe solution (not advised), is to enable <em>Insecure connections</em> in the advanced identity settings (navigation menu, tap <em>Settings</em>, tap <em>Manual setup</em>, tap <em>Identities</em>, tap the identity, tap <em>Advanced</em>).</p>
 <p>Alternatively, you can accept the fingerprint of invalid server certificates like this:</p>
 <ol type="1">
