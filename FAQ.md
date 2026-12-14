@@ -926,7 +926,7 @@ You should not change the username!
 Note that you can select the default sending address via the three-dots overflow menu at the top right of the message editor (not the start screen!).
 
 **Important**: In the case of an Outlook (consumer) account, you should first authenticate the account again with the "Outlook/Office" wizard,
-else there will probably the error '... *NoPrimarySmtpAddress* ...'.
+else, you may receive the error '... *NoPrimarySmtpAddress* ...'.
 
 **In many cases, an alias address must first be verified via the website of the mail provider**
 
@@ -1127,6 +1127,8 @@ openssl pkcs12 -export -legacy -in certbag.pem >legacy.p12
 
 Note that .p12 and .pfx are interchangeable.
 You can find more information about this issue [here](https://stackoverflow.com/questions/71872900/installing-pcks12-certificate-in-android-wrong-password-bug)
+
+**Important**: ECDH requires Android 12 or later.
 
 <br>
 
