@@ -1446,7 +1446,12 @@ An Outlook / Live / Hotmail account can be set up via the quick setup wizard and
 
 To use third-party email apps for consumer Outlook accounts, IMAP must be enabled.
 For this, please go to the Outlook website with a browser, switch to desktop mode (mostly via the three-dot overflow menu of the browser),
-tap on the settings wheel at the top right, select 'Mail', select 'Forwarding and IMAP', and in the section 'POP and IMAP' enable 'Let devices and apps use IMAP'.
+tap on the settings wheel at the top right, select '*Mail*', select '*Forwarding and IMAP*', and in the section '*POP and IMAP*' enable '*Let devices and apps use IMAP*'.
+If you use a VPN, please ensure you disable it first.
+If it is a brand-new account, please read the following paragraph.
+
+**Important**: It is often not possible to enable IMAP during the first few weeks after creating a new Outlook account.
+Please see [here](https://learn.microsoft.com/en-us/answers/questions/5531331/imap-setting-wont-stay-enabled-on-outlook-com-acco).
 
 **Important**: a personal and a business account can have the same email address, but have different mailboxes (folders). So, please make sure you select the right option.
 
@@ -3904,7 +3909,7 @@ FairEmail provides common text formatting (bold, italic, underline, text size an
 Alternatively, you can use [Markdown](https://en.wikipedia.org/wiki/Markdown).
 You can enable Markdown support via the three-dot overflow menu at the top right of the message editor.
 
-Please be aware that **normal styling will be ignored** when using Markdown, or, in other words, you can mix.
+Please be aware that **normal styling will be ignored** when using Markdown, or, in other words, you cannot mix.
 
 Markdown is an experimental feature.
 
@@ -6138,7 +6143,7 @@ Note that you are required to switch to a [paid plan](https://openai.com/api/pri
 An alternative to OpenAI is using [Groq](https://groq.com/).
 
 * Endpoint: **https://api.groq.com/openai/v1/**
-* Suggested [model](https://console.groq.com/docs/models): **gemma2-9b-it** or **llama-3.3-70b-versatile**
+* Select a [model](https://console.groq.com/docs/models)
 
 It's faster and free to use for now.
 
@@ -6635,7 +6640,7 @@ Changes in the past resulted too often in lots of complaints of other people.
 Requested features should:
 
 * be within the scope of the app
-* be useful to more than a few people
+* be useful to more than a few people (at least 100 people)
 * fit logically and consistently within the app
 * fit within the philosophy of the app (privacy-oriented, security-minded)
 * comply with common standards (IMAP, SMTP, etc.)
@@ -6649,9 +6654,6 @@ Fonts, sizes, colors, etc should be material design whenever possible.
 
 There are requests daily to change the appearance in this or that way, but the problem is that these requests are more often than not conflicting.
 To prevent making other people unhappy, changes in the appearance always need to clearly and objectively contribute to the usability of the app to be considered.
-
-A feature will be considered useful to most people if more than 0.5% of the users request a feature, which in practice means about 2500 people.
-Assuming that only 10% of the app's users will ask for a new feature, about 250 requests are needed to add a new feature.
 
 Features not fulfilling these requirements will likely be rejected.
 This is also to keep maintenance and support in the long term feasible.
@@ -6675,4 +6677,4 @@ Note that there are already more features and options in FairEmail than in any o
 
 <br />
 
-Copyright &copy; 2018-2024 Marcel Bokhorst.
+Copyright &copy; 2018-2026 Marcel Bokhorst.

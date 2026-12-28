@@ -956,7 +956,8 @@ keyword:&lt;keyword&gt;</code></pre>
 </blockquote>
 <p><br /></p>
 <p>An Outlook / Live / Hotmail account can be set up via the quick setup wizard and selecting “<em>Outlook/Office 365 (OAuth)</em>”.</p>
-<p>To use third-party email apps for consumer Outlook accounts, IMAP must be enabled. For this, please go to the Outlook website with a browser, switch to desktop mode (mostly via the three-dot overflow menu of the browser), tap on the settings wheel at the top right, select ‘Mail’, select ‘Forwarding and IMAP’, and in the section ‘POP and IMAP’ enable ‘Let devices and apps use IMAP’.</p>
+<p>To use third-party email apps for consumer Outlook accounts, IMAP must be enabled. For this, please go to the Outlook website with a browser, switch to desktop mode (mostly via the three-dot overflow menu of the browser), tap on the settings wheel at the top right, select ‘<em>Mail</em>’, select ‘<em>Forwarding and IMAP</em>’, and in the section ‘<em>POP and IMAP</em>’ enable ‘<em>Let devices and apps use IMAP</em>’. If you use a VPN, please ensure you disable it first. If it is a brand-new account, please read the following paragraph.</p>
+<p><strong>Important</strong>: It is often not possible to enable IMAP during the first few weeks after creating a new Outlook account. Please see <a href="https://learn.microsoft.com/en-us/answers/questions/5531331/imap-setting-wont-stay-enabled-on-outlook-com-acco">here</a>.</p>
 <p><strong>Important</strong>: a personal and a business account can have the same email address, but have different mailboxes (folders). So, please make sure you select the right option.</p>
 <p>Microsoft said “<em>We have turned off SMTP AUTH for millions of tenants not using it</em>”, which can result in this error message:</p>
 <pre><code>535 5.7.139 Authentication unsuccessful, SmtpClientAuthentication is disabled for the Tenant.
@@ -2082,7 +2083,7 @@ Y1 OK CAPABILITY completed</code></pre>
 <p>🌎 <a href="https://translate.google.com/translate?sl=en&amp;u=https%3A%2F%2Fgithub.com%2FM66B%2FFairEmail%2Fblob%2Fmaster%2FFAQ.md%23faq99">Google Translate</a></p>
 <p>FairEmail provides common text formatting (bold, italic, underline, text size and color, etc.) via a toolbar that appears after selecting some text.</p>
 <p>Alternatively, you can use <a href="https://en.wikipedia.org/wiki/Markdown">Markdown</a>. You can enable Markdown support via the three-dot overflow menu at the top right of the message editor.</p>
-<p>Please be aware that <strong>normal styling will be ignored</strong> when using Markdown, or, in other words, you can mix.</p>
+<p>Please be aware that <strong>normal styling will be ignored</strong> when using Markdown, or, in other words, you cannot mix.</p>
 <p>Markdown is an experimental feature.</p>
 <p><br /></p>
 <p><a name="faq100"></a> <strong>(100) How can I synchronize Gmail categories?</strong></p>
@@ -3091,7 +3092,7 @@ adb install /path/to/FairEmail-xxx.apk</code></pre>
 <p>An alternative to OpenAI is using <a href="https://groq.com/">Groq</a>.</p>
 <ul>
 <li>Endpoint: <strong>https://api.groq.com/openai/v1/</strong></li>
-<li>Suggested <a href="https://console.groq.com/docs/models">model</a>: <strong>gemma2-9b-it</strong> or <strong>llama-3.3-70b-versatile</strong></li>
+<li>Select a <a href="https://console.groq.com/docs/models">model</a></li>
 </ul>
 <p>It’s faster and free to use for now.</p>
 <p><br></p>
@@ -3325,7 +3326,7 @@ adb install /path/to/FairEmail-xxx.apk</code></pre>
 <p>Requested features should:</p>
 <ul>
 <li>be within the scope of the app</li>
-<li>be useful to more than a few people</li>
+<li>be useful to more than a few people (at least 100 people)</li>
 <li>fit logically and consistently within the app</li>
 <li>fit within the philosophy of the app (privacy-oriented, security-minded)</li>
 <li>comply with common standards (IMAP, SMTP, etc.)</li>
@@ -3334,7 +3335,6 @@ adb install /path/to/FairEmail-xxx.apk</code></pre>
 <p>Features unrelated to email, including reading newsgroups and reading RSS feeds, fall outside the scope of the project.</p>
 <p>The goal of the design is to be minimalistic (no unnecessary menus, buttons, etc) and non distracting (no fancy colors, animations, etc). All displayed things should be useful in one or another way and should be carefully positioned for easy usage. Fonts, sizes, colors, etc should be material design whenever possible.</p>
 <p>There are requests daily to change the appearance in this or that way, but the problem is that these requests are more often than not conflicting. To prevent making other people unhappy, changes in the appearance always need to clearly and objectively contribute to the usability of the app to be considered.</p>
-<p>A feature will be considered useful to most people if more than 0.5% of the users request a feature, which in practice means about 2500 people. Assuming that only 10% of the app’s users will ask for a new feature, about 250 requests are needed to add a new feature.</p>
 <p>Features not fulfilling these requirements will likely be rejected. This is also to keep maintenance and support in the long term feasible. Please see also this Wikipedia article about <a href="https://en.wikipedia.org/wiki/Feature_creep">feature creep</a>.</p>
 <p>Note that there are already more features and options in FairEmail than in any other Android email client.</p>
 <p><br /></p>
@@ -3345,6 +3345,6 @@ adb install /path/to/FairEmail-xxx.apk</code></pre>
 <p><br /></p>
 <p><strong>GitHub issues and GitHub pull requests are disabled due to frequent misusage.</strong></p>
 <p><br /></p>
-<p>Copyright © 2018-2024 Marcel Bokhorst.</p>
+<p>Copyright © 2018-2026 Marcel Bokhorst.</p>
 </body>
 </html>
